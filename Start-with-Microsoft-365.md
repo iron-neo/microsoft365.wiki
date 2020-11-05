@@ -12,7 +12,7 @@
 
 При первом входе система предлагает сменить пароль:
 
-<img src="https://github.com/iron-neo/microsoft365/blob/main/images/teamsguide3.jpg" width="65%">
+<img src="https://github.com/iron-neo/microsoft365/blob/main/images/teamsguide3.png" width="65%">
 
 
 После ввода пароля Вы попадаете на домашнюю страницу. 
